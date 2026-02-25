@@ -1,0 +1,38 @@
+.app {
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.app-main {
+  width: 100%;
+  max-width: 800px;
+}
+
+.tree-container {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Color coding for different levels */
+.tree-node[data-level="0"] > .node-content .node-name {
+  color: #1976d2;
+  font-weight: 600;
+}
+
+.tree-node[data-level="1"] > .node-content .node-name {
+  color: #2e7d32;
+}
+
+.tree-node[data-level="2"] > .node-content .node-name {
+  color: #ed6c02;
+}
+
+.tree-node[data-level="3"] > .node-content .node-name {
+  color: #9c27b0;
+}
