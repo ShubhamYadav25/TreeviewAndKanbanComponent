@@ -10,9 +10,7 @@ import {
 } from '@dnd-kit/core';
 import {
   arrayMove,
-  SortableContext,
   sortableKeyboardCoordinates,
-  verticalListSortingStrategy,
 } from '@dnd-kit/sortable';
 import { KanbanData, Card, ColumnType } from './types';
 import './KanbanBoard.css';
